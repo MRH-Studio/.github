@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/356992472?v=4" width="88" alt="MRH Studio logo"/>
+<img src="./logo.svg" width="88" alt="MRH Studio logo"/>
 
 <img src="./ecosystem.svg" width="100%" alt="MRH Studio digital engineering ecosystem"/>
 
