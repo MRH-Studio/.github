@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./logo.svg" width="88" alt="MRH Studio logo"/>
-
 <img src="./ecosystem.svg" width="100%" alt="MRH Studio digital engineering ecosystem"/>
 
 **Digital products · Cloud infrastructure · Automation**
