@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./ecosystem-clean.svg" width="100%" alt="MRH Studio digital engineering ecosystem"/>
+<img src="./ecosystem-motion.svg" width="100%" alt="MRH Studio digital engineering ecosystem"/>
 
 **Digital products · Cloud infrastructure · Automation**
 
